@@ -26,6 +26,6 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 
 I have a skill roadmap on [roadmap.sh](https://roadmap.sh/u/sillie) btw (Some of my top skills there vv)
 
-[![roadmap.sh](https://roadmap.sh/card/tall/6786ac4a7dbe4fb0268de3a3?variant=dark&roadmaps=linux%2Ccyber-security%2Cpython%2Cshell-bash)](https://roadmap.sh)
+[![roadmap.sh](https://roadmap.sh/card/tall/6786ac4a7dbe4fb0268de3a3?variant=dark&roadmaps=python%2Clinux%2Ccyber-security%2Cshell-bash)](https://roadmap.sh)
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=DVP-F&hide=issues&theme=algolia)](https://github.com/anuraghazra/github-readme-stats)
