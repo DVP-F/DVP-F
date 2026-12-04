@@ -36,18 +36,62 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 
 ![NASM Assembly](https://img.shields.io/badge/NASM-Assembly-4E9CD3?style=for-the-badge)
 ![COBOL](https://img.shields.io/badge/COBOL-Enterprise-005CA9?style=for-the-badge)
-![Batch](https://img.shields.io/badge/Batch-Windows-0078D6?style=for-the-badge)
+
+### .NET & Application Development
+
+![.NET](https://img.shields.io/badge/.NET-Development-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET WPF](https://img.shields.io/badge/.NET%20WPF-Desktop%20Apps-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Superset Development](https://img.shields.io/badge/Superset-Development-20A39E?style=for-the-badge)
+![CLI Tool Development](https://img.shields.io/badge/CLI%20Tools-Development-4C4C4C?style=for-the-badge)
+
+### Interop
+
+![Rust JNI](https://img.shields.io/badge/Rust-JNI%20Interop-DEA584?style=for-the-badge&logo=rust&logoColor=white)
+![Native Interop](https://img.shields.io/badge/Native-Interop-8A2BE2?style=for-the-badge)
+
+### Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Databases-336791?style=for-the-badge)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-T--SQL-CC2927?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Android
+
+![Android Development](https://img.shields.io/badge/Android-Development-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+### Scripting & Automation
+
+![Bash Scripting](https://img.shields.io/badge/Bash-Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Python Scripting](https://img.shields.io/badge/Python-Scripting-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Batch Scripting](https://img.shields.io/badge/Batch-Windows%20Scripting-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Windows Automation](https://img.shields.io/badge/Windows-Automation-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+### DevOps & CI/CD
+
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-2088FF?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Workflows-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Version Control
+
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### Systems & Platforms
 
 ![Linux](https://skillicons.dev/icons?i=linux)
 ![Windows](https://skillicons.dev/icons?i=windows)
 
-![Hardware](https://img.shields.io/badge/Hardware-Builds%20%26%20Troubleshooting-232F3E?style=for-the-badge)
-![Software](https://img.shields.io/badge/Software-Configuration%20%26%20Support-0078D4?style=for-the-badge)
 ![Servers](https://img.shields.io/badge/Servers-Administration-E9573F?style=for-the-badge)
 ![Proxmox](https://img.shields.io/badge/Proxmox-Virtualization-E57000?style=for-the-badge)
 ![Networking](https://img.shields.io/badge/Networking-Infrastructure-009639?style=for-the-badge)
+![TrueNAS](https://img.shields.io/badge/TrueNAS-Storage%20Server-0095D5?style=for-the-badge)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-Administration-0078D6?style=for-the-badge)
+![Apache](https://img.shields.io/badge/Apache-Web%20Server-D22128?style=for-the-badge)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-Rolling%20Release-1793D1?style=for-the-badge)
+![Debian](https://img.shields.io/badge/Debian-Stable%20Linux-A81D33?style=for-the-badge)
+![Parrot OS](https://img.shields.io/badge/Parrot%20OS-Security%20Linux-00B4D8?style=for-the-badge)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-Security%20%26%20Pentesting-367BF0?style=for-the-badge&logo=kali-linux&logoColor=white)
+![Custom ISOs](https://img.shields.io/badge/Custom%20ISOs-OS%20Deployment-1793D1?style=for-the-badge)
 
 #### Contact : [git.gay/DVP-F/CONTACT](https://git.gay/DVP-F/CONTACT)  
 
