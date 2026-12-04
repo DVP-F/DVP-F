@@ -31,7 +31,6 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 ![Shell Script](https://skillicons.dev/icons?i=bash)
 ![C++](https://skillicons.dev/icons?i=cpp)
 ![C#](https://skillicons.dev/icons?i=cs)
-![C](https://skillicons.dev/icons?i=c)
 ![Kotlin](https://skillicons.dev/icons?i=kotlin)
 
 ### .NET & Application Development
@@ -89,6 +88,8 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 ![WinAPI](https://img.shields.io/badge/WinAPI-Native%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ### Learning
+
+![C](https://skillicons.dev/icons?i=c)
 
 ![NASM Assembly](https://img.shields.io/badge/NASM-Assembly-4E9CD3?style=for-the-badge)
 ![x86 Assembly](https://img.shields.io/badge/x86-Assembly-0071C5?style=for-the-badge)
