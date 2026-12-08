@@ -32,8 +32,8 @@ NASM/x86 assembly, COBOL
 **Platforms and operations**
 
 ![Platforms](https://skillicons.dev/icons?i=linux,arch,debian,kali,windows,git,vscodium&perline=7)  
-GitHub, Codeberg, Git.gay, Queercoded Git, Proxmox, TrueNAS  
-Windows Services, CI/CD, Android, Networking, Windows Server, Arch Linux, Debian, Parrot OS, Kali Linux  
+GitHub, Codeberg, Git.gay, Queercoded Git, Proxmox, TrueNAS, Parrot OS, Zorin OS  
+Windows Services, CI/CD, Android, Networking, Windows Server  
 
 **Application, web, and data**
 
