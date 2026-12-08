@@ -38,7 +38,7 @@ Windows Services, CI/CD, Android, Networking, Windows Server, Arch Linux, Debian
 **Application, web, and data**
 
 ![Application, web, and data](https://skillicons.dev/icons?i=dotnet,html,css,js,mongodb,mysql&perline=6)  
-WPF, Superset, CLI tools, FFI, JNI, WinAPI, SQL, SQL Server, OpenGL, Vulkan  
+WPF, Superset, CLI tools, FFI, JNI, SQL, T-SQL, SQL Server  
 
 #### Contact : [git.gay/DVP-F/CONTACT](https://git.gay/DVP-F/CONTACT)  
 
