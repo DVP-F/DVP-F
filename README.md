@@ -24,104 +24,20 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 
 ## Skills
 
-### Languages
+**Languages**
 
-![Python](https://skillicons.dev/icons?i=py)
-![Rust](https://skillicons.dev/icons?i=rust)
-![Shell Script](https://skillicons.dev/icons?i=bash)
-![C++](https://skillicons.dev/icons?i=cpp)
-![C#](https://skillicons.dev/icons?i=cs)
-![Kotlin](https://skillicons.dev/icons?i=kotlin)
+![Languages](https://skillicons.dev/icons?i=py,rust,bash,cpp,cs,kotlin,c,zig,haskell,lua,java&perline=11)  
+NASM/x86 assembly, COBOL  
 
-### .NET & Application Development
+**Platforms and operations**
 
-![.NET](https://img.shields.io/badge/.NET-Development-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET WPF](https://img.shields.io/badge/.NET%20WPF-Desktop%20Apps-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Superset Development](https://img.shields.io/badge/Superset-Development-20A39E?style=for-the-badge)
-![CLI Tool Development](https://img.shields.io/badge/CLI%20Tools-Development-4C4C4C?style=for-the-badge)
+![Platforms](https://skillicons.dev/icons?i=linux,windows,apache,git,githubactions,powershell&perline=6)  
+Proxmox, TrueNAS, systemd, Windows Services, CI/CD  
 
-### Web Development
+**Application, web, and data**
 
-![HTML5](https://img.shields.io/badge/HTML5-Basic%20Development-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Basic%20Development-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Basic%20Development-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Interop
-
-![FFI](https://img.shields.io/badge/FFI-Foreign%20Function%20Interface-6C3483?style=for-the-badge)
-![JNI](https://img.shields.io/badge/JNI-Java%20Native%20Interface-E76F00?style=for-the-badge)
-![Rust JNI](https://img.shields.io/badge/Rust-JNI%20Interop-DEA584?style=for-the-badge&logo=rust&logoColor=white)
-![Native Interop](https://img.shields.io/badge/Native-Interop-8A2BE2?style=for-the-badge)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Databases-336791?style=for-the-badge)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-T--SQL-CC2927?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Android
-
-![Android Development](https://img.shields.io/badge/Android-Development-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Scripting & Automation
-
-![Bash Scripting](https://img.shields.io/badge/Bash-Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Python Scripting](https://img.shields.io/badge/Python-Scripting-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Batch Scripting](https://img.shields.io/badge/Batch-Windows%20Scripting-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Learning-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-### DevOps & CI/CD
-
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-2088FF?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Workflows-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-### Version Control
-
-![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Systems Programming & Services
-
-![systemd Timers](https://img.shields.io/badge/systemd-Timers-0A0A0A?style=for-the-badge&logo=systemd&logoColor=white)
-![systemd Services](https://img.shields.io/badge/systemd-Services-0A0A0A?style=for-the-badge&logo=systemd&logoColor=white)
-![Windows Services](https://img.shields.io/badge/Windows-Services-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![WinAPI](https://img.shields.io/badge/WinAPI-Native%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-### Learning
-
-![C](https://skillicons.dev/icons?i=c)
-
-![NASM Assembly](https://img.shields.io/badge/NASM-Assembly-4E9CD3?style=for-the-badge)
-![x86 Assembly](https://img.shields.io/badge/x86-Assembly-0071C5?style=for-the-badge)
-![COBOL](https://img.shields.io/badge/COBOL-Enterprise-005CA9?style=for-the-badge)
-![Zig](https://img.shields.io/badge/Zig-Systems%20Programming-F7A41D?style=for-the-badge&logo=zig&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-Graphics-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-Graphics-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
-
-### Systems & Platforms
-
-![Linux](https://skillicons.dev/icons?i=linux)
-![Windows](https://skillicons.dev/icons?i=windows)
-
-![Servers](https://img.shields.io/badge/Servers-Administration-E9573F?style=for-the-badge)
-![Proxmox](https://img.shields.io/badge/Proxmox-Virtualization-E57000?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-Infrastructure-009639?style=for-the-badge)
-![TrueNAS](https://img.shields.io/badge/TrueNAS-Storage%20Server-0095D5?style=for-the-badge)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-Administration-0078D6?style=for-the-badge)
-![Apache](https://img.shields.io/badge/Apache-Web%20Server-D22128?style=for-the-badge)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-Rolling%20Release-1793D1?style=for-the-badge)
-![Debian](https://img.shields.io/badge/Debian-Stable%20Linux-A81D33?style=for-the-badge)
-![Parrot OS](https://img.shields.io/badge/Parrot%20OS-Security%20Linux-00B4D8?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-Security%20%26%20Pentesting-367BF0?style=for-the-badge&logo=kali-linux&logoColor=white)
-
-### Planned
-
-![Haskell](https://img.shields.io/badge/Haskell-Planned-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
-![Odin](https://img.shields.io/badge/Odin-Planned-3882D2?style=for-the-badge)
-![UwU++](https://img.shields.io/badge/UwU%2B%2B-Planned-FF69B4?style=for-the-badge)
-![Yappaccino](https://img.shields.io/badge/Yappaccino-Planned-BD8BCE?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-Planned-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-Planned-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Application, web, and data](https://skillicons.dev/icons?i=dotnet,html,css,js,mongodb,mysql&perline=6)  
+WPF, Superset, CLI tools, FFI, JNI, WinAPI, SQL, SQL Server, OpenGL, Vulkan  
 
 #### Contact : [git.gay/DVP-F/CONTACT](https://git.gay/DVP-F/CONTACT)  
 
