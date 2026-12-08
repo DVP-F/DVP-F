@@ -26,7 +26,7 @@ Check my contact page below or use this link ([eMail Form](mailto:carnx00%2Bjkmp
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=py,rust,bash,cpp,cs,kotlin,c,zig&perline=11)  
+![Languages](https://skillicons.dev/icons?i=py,rust,bash,cpp,cs,c,kotlin,zig,regex&perline=11)  
 NASM/x86 assembly, COBOL  
 
 **Platforms and operations**
